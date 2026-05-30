@@ -1,0 +1,35 @@
+body{ 
+    margin: 0;
+    padding: 0;
+    }
+
+.container {
+    margin-left: 20px;
+    margin-top: 20px;
+    width: 330px;
+    padding-left: 10px;
+    padding-top: 15px;
+    height: 250px;
+    background-color: rgb(182, 124, 37);
+          }
+
+.P1 {
+    width: 300px;
+    height: 40px;
+    margin-bottom: 30px;
+    background-color: gray;
+}
+
+.P2 {
+    width: 300px;
+    height: 40px;
+    margin-bottom: 30px;
+    background-color: gray;
+}
+
+.P3 {
+    width: 300px;
+    height: 40px;
+    margin-bottom: 30px;
+    background-color: gray;
+}
